@@ -1,0 +1,29 @@
+.wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.sidebar {
+    flex-grow: 1;
+    flex-basis: 250px;
+}
+
+.main {
+    flex-grow: 999;
+    flex-basis: 0;
+    min-width: 50%;
+}
+.header{
+  flex-grow: 1;
+  flex-basis: auto;
+  display: flex;
+  align-items: center;
+  font-size: 1.5rem
+
+}
+
+body {
+    font-family: "Comic Sans MS", "Comic Sans", cursive;
+    font-size: 0.8rem
+}
