@@ -12,7 +12,8 @@
 .main {
     flex-grow: 999;
     flex-basis: 0;
-    min-width: 50%;
+    margin-left: 50%;
+    background-color: red;
 }
 .header{
   flex-grow: 1;
@@ -23,7 +24,7 @@
 
 }
 
-body {
+.body {
     font-family: "Comic Sans MS", "Comic Sans", cursive;
-    font-size: 0.8rem
+    font-size: 1.2rem
 }
