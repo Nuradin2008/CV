@@ -13,18 +13,22 @@
     flex-grow: 999;
     flex-basis: 0;
     margin-left: 50%;
-    background-color: red;
-}
-.header{
-  flex-grow: 1;
-  flex-basis: auto;
-  display: flex;
-  align-items: center;
-  font-size: 1.5rem
-
 }
 
-.body {
+.header {
+    flex-grow: 1;
+    flex-basis: auto;
+    display: flex;
+    align-items: center;
+    font-size: 1.5rem;
+}
+
+body {
     font-family: "Comic Sans MS", "Comic Sans", cursive;
-    font-size: 1.2rem
+    font-size: 1.2rem;
+    background-image: url('background.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
 }
